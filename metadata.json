@@ -1,0 +1,7 @@
+{
+  "name": "Dr. Sanjana's Herbal Products",
+  "description": "An advanced, 3D-inspired 5-page herbal healthcare website featuring natural remedies, skin, hair, and health support with a medical trust aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
